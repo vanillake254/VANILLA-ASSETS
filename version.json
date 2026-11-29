@@ -1,9 +1,9 @@
 {
-  "version": "1.1.5",
-  "sha": "v1.1.5-202611292135",
-  "commitDate": "2026-11-29T21:37:26Z",
+  "version": "1.1.6",
+  "sha": "v1.1.6-202611292144",
+  "commitDate": "2026-11-29T21:44:34Z",
   "title": "Vanilla Auction Software Update",
-  "description": "v1.1.5: Uncompressed signed EXE installers to eliminate Windows Defender false positives (includes all v1.1.4 features). Click below to download and install.",
-  "cashierDownloadUrl": "https://github.com/vanillake254/VANILLA-ASSETS/releases/download/v1.1.5-202611292135/VanillaAuction-Cashier-Setup.exe",
-  "opsDownloadUrl": "https://github.com/vanillake254/VANILLA-ASSETS/releases/download/v1.1.5-202611292135/VanillaAuction-Manager-Setup.exe"
+  "description": "v1.1.6: Uncompressed Inno Setup installers in standard ZIP archives (includes all v1.1.4 features). Click below to download and install.",
+  "cashierDownloadUrl": "https://github.com/vanillake254/VANILLA-ASSETS/releases/download/v1.1.6-202611292144/VanillaAuction-Cashier-Setup.zip",
+  "opsDownloadUrl": "https://github.com/vanillake254/VANILLA-ASSETS/releases/download/v1.1.6-202611292144/VanillaAuction-Manager-Setup.zip"
 }
