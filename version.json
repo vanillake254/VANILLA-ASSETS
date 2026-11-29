@@ -1,9 +1,9 @@
 {
-  "version": "1.1.0",
-  "sha": "v1.1.0-202611291657",
-  "commitDate": "2026-11-29T16:57:04Z",
+  "version": "1.1.1",
+  "sha": "v1.1.1-202611291815",
+  "commitDate": "2026-11-29T18:15:04Z",
   "title": "Vanilla Auction Software Update",
-  "description": "v1.1.0: Sales Audit tax/payout reconciliation, rapid keypad validation, and auto-versioning. Click below to download and install.",
-  "cashierDownloadUrl": "https://github.com/vanillake254/VANILLA-ASSETS/releases/download/v1.1.0-202611291657/VanillaAuction-Cashier-Setup.zip",
-  "opsDownloadUrl": "https://github.com/vanillake254/VANILLA-ASSETS/releases/download/v1.1.0-202611291657/VanillaAuction-Manager-Setup.zip"
+  "description": "v1.1.1: Clean PDF symbols, fix update acknowledgment persistence, and cashier download link. Click below to download and install.",
+  "cashierDownloadUrl": "https://github.com/vanillake254/VANILLA-ASSETS/releases/download/v1.1.1-202611291815/VanillaAuction-Cashier-Setup.zip",
+  "opsDownloadUrl": "https://github.com/vanillake254/VANILLA-ASSETS/releases/download/v1.1.1-202611291815/VanillaAuction-Manager-Setup.zip"
 }
