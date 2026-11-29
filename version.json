@@ -1,9 +1,9 @@
 {
-  "version": "1.1.8",
-  "sha": "v1.1.8-202611292305",
-  "commitDate": "2026-11-29T23:05:25Z",
+  "version": "1.1.9",
+  "sha": "v1.1.9-202611292321",
+  "commitDate": "2026-11-29T23:21:55Z",
   "title": "Vanilla Auction Software Update",
-  "description": "v1.1.8: Add Amount, Tax (N/A if none), and Total columns to Sales Audit Report Section 3. Click below to download and install.",
-  "cashierDownloadUrl": "https://github.com/vanillake254/VANILLA-ASSETS/releases/download/v1.1.8-202611292305/VanillaAuction-Cashier-Setup.zip",
-  "opsDownloadUrl": "https://github.com/vanillake254/VANILLA-ASSETS/releases/download/v1.1.8-202611292305/VanillaAuction-Manager-Setup.zip"
+  "description": "v1.1.9: Lock tax checkbox on settled orders & add totals row to Sales Audit Report Section 3. Click below to download and install.",
+  "cashierDownloadUrl": "https://github.com/vanillake254/VANILLA-ASSETS/releases/download/v1.1.9-202611292321/VanillaAuction-Cashier-Setup.zip",
+  "opsDownloadUrl": "https://github.com/vanillake254/VANILLA-ASSETS/releases/download/v1.1.9-202611292321/VanillaAuction-Manager-Setup.zip"
 }
