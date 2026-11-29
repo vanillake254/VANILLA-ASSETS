@@ -1,9 +1,9 @@
 {
-  "version": "1.1.1",
-  "sha": "v1.1.1-202611291815",
-  "commitDate": "2026-11-29T18:15:04Z",
+  "version": "1.1.2",
+  "sha": "v1.1.2-202611291822",
+  "commitDate": "2026-11-29T18:22:58Z",
   "title": "Vanilla Auction Software Update",
-  "description": "v1.1.1: Clean PDF symbols, fix update acknowledgment persistence, and cashier download link. Click below to download and install.",
-  "cashierDownloadUrl": "https://github.com/vanillake254/VANILLA-ASSETS/releases/download/v1.1.1-202611291815/VanillaAuction-Cashier-Setup.zip",
-  "opsDownloadUrl": "https://github.com/vanillake254/VANILLA-ASSETS/releases/download/v1.1.1-202611291815/VanillaAuction-Manager-Setup.zip"
+  "description": "v1.1.2: Revert download URL mapping and document cross-mapping. Click below to download and install.",
+  "cashierDownloadUrl": "https://github.com/vanillake254/VANILLA-ASSETS/releases/download/v1.1.2-202611291822/VanillaAuction-Cashier-Setup.zip",
+  "opsDownloadUrl": "https://github.com/vanillake254/VANILLA-ASSETS/releases/download/v1.1.2-202611291822/VanillaAuction-Manager-Setup.zip"
 }
