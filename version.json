@@ -1,9 +1,9 @@
 {
-  "version": "1.1.3",
-  "sha": "v1.1.3-202611291859",
-  "commitDate": "2026-11-29T18:59:54Z",
+  "version": "1.1.4",
+  "sha": "v1.1.4-202611292040",
+  "commitDate": "2026-11-29T20:40:39Z",
   "title": "Vanilla Auction Software Update",
-  "description": "v1.1.3: Fix update description doubling, add dismiss button on update banner, fix cashier notification subtitle. Click below to download and install.",
-  "cashierDownloadUrl": "https://github.com/vanillake254/VANILLA-ASSETS/releases/download/v1.1.3-202611291859/VanillaAuction-Cashier-Setup.zip",
-  "opsDownloadUrl": "https://github.com/vanillake254/VANILLA-ASSETS/releases/download/v1.1.3-202611291859/VanillaAuction-Manager-Setup.zip"
+  "description": "v1.1.4: Accurate floor revenue/items, show all bidder checkouts, merge-on-reassign, checkout multi-order selector, updated cashier nav. Click below to download and install.",
+  "cashierDownloadUrl": "https://github.com/vanillake254/VANILLA-ASSETS/releases/download/v1.1.4-202611292040/VanillaAuction-Cashier-Setup.zip",
+  "opsDownloadUrl": "https://github.com/vanillake254/VANILLA-ASSETS/releases/download/v1.1.4-202611292040/VanillaAuction-Manager-Setup.zip"
 }
