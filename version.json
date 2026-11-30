@@ -1,9 +1,9 @@
 {
-  "version": "1.1.9",
-  "sha": "v1.1.9-202611292321",
-  "commitDate": "2026-11-29T23:21:55Z",
+  "version": "1.2.0",
+  "sha": "v1.2.0-202611300011",
+  "commitDate": "2026-11-30T00:11:02Z",
   "title": "Vanilla Auction Software Update",
-  "description": "v1.1.9: Lock tax checkbox on settled orders & add totals row to Sales Audit Report Section 3. Click below to download and install.",
-  "cashierDownloadUrl": "https://github.com/vanillake254/VANILLA-ASSETS/releases/download/v1.1.9-202611292321/VanillaAuction-Cashier-Setup.zip",
-  "opsDownloadUrl": "https://github.com/vanillake254/VANILLA-ASSETS/releases/download/v1.1.9-202611292321/VanillaAuction-Manager-Setup.zip"
+  "description": "v1.2.0: Seller Payouts Print & collapsed actions, Audit Report Email, Top PDF Banner on all emailed receipts, instant Email Log delete. Click below to download and install.",
+  "cashierDownloadUrl": "https://github.com/vanillake254/VANILLA-ASSETS/releases/download/v1.2.0-202611300011/VanillaAuction-Cashier-Setup.zip",
+  "opsDownloadUrl": "https://github.com/vanillake254/VANILLA-ASSETS/releases/download/v1.2.0-202611300011/VanillaAuction-Manager-Setup.zip"
 }
