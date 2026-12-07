@@ -1,9 +1,9 @@
 {
-  "version": "1.2.1",
-  "sha": "v1.2.1-202611300042",
-  "commitDate": "2026-11-30T00:42:07Z",
+  "version": "1.2.2",
+  "sha": "v1.2.2-202612070043",
+  "commitDate": "2026-12-07T00:43:21Z",
   "title": "Vanilla Auction Software Update",
-  "description": "v1.2.1: Fix vertical text wrapping on Auction Reports bar & add Auction Reports to Cashier app. Click below to download and install.",
-  "cashierDownloadUrl": "https://github.com/vanillake254/VANILLA-ASSETS/releases/download/v1.2.1-202611300042/VanillaAuction-Cashier-Setup.zip",
-  "opsDownloadUrl": "https://github.com/vanillake254/VANILLA-ASSETS/releases/download/v1.2.1-202611300042/VanillaAuction-Manager-Setup.zip"
+  "description": "v1.2.2: Add optional Card Fee (2.6% + \.15) on checkout, bidder receipts, and sales audit report. Click below to download and install.",
+  "cashierDownloadUrl": "https://github.com/vanillake254/VANILLA-ASSETS/releases/download/v1.2.2-202612070043/VanillaAuction-Cashier-Setup.zip",
+  "opsDownloadUrl": "https://github.com/vanillake254/VANILLA-ASSETS/releases/download/v1.2.2-202612070043/VanillaAuction-Manager-Setup.zip"
 }
